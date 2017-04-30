@@ -5,7 +5,7 @@ Below are the datasets including game ratings and unit sales. Furthermore, I hav
 r franchise information and best-selling video game based on money earned and not units sold. This is a \
 significantly smaller dataset.
 
-+ IGN game ratings ([link](http://www.gamerankings.com/sites/1188-ign/index.html?platform=116))
++ IGN game ratings ([Link](http://www.gamerankings.com/sites/1188-ign/index.html?platform=116))
 + VG Sales page 1 ([Link](http://www.vgchartz.com/gamedb/?name=&publisher=&platform=&genre=&minSales=0&results=1000))
 + Excel game ratings ([Link](https://www.dropbox.com/s/09sh15zbtwg9eu3/gamedata.xlsx))
 + VG Wiki with franchise information ([Link](http://vgsales.wikia.com/wiki/Video_Game_Sales_Wiki))
