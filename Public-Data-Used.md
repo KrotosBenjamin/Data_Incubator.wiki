@@ -1,9 +1,5 @@
 # Video Gaming Datasets
-I first download the available excel file for game rating, and convert to csv. Next, I need the sales data for these games.
-
-Below are the datasets including game ratings and unit sales. Furthermore, I have additional datasets fo\
-r franchise information and best-selling video game based on money earned and not units sold. This is a \
-significantly smaller dataset.
+Below are the datasets including game ratings and unit sales. Furthermore, I have additional datasets for franchise information and best-selling video game based on money earned and not units sold. This is a significantly smaller dataset.
 
 + IGN game ratings ([Link](http://www.gamerankings.com/sites/1188-ign/index.html?platform=116))
 + VG Sales page 1 ([Link](http://www.vgchartz.com/gamedb/?name=&publisher=&platform=&genre=&minSales=0&results=1000))
